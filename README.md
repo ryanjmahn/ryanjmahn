@@ -11,7 +11,7 @@ co-founder @ openwm | 17 | seoul
 
 ---
 
-**building**
+**now**
 - [openwm] - verification layer for physical ai 
 
 **prev.**
@@ -19,7 +19,8 @@ co-founder @ openwm | 17 | seoul
 - [dermamnist](https://github.com/ryanjmahn/DermaMNIST-Extension) — downsampling erases 4/5 diagnostic patterns; fix cuts skin-tone gap 52% | co-author · neurips '26 aidar
 - [kras g12d](https://github.com/ryanjmahn/KRAS-G12D-SIIP-Benchmark) — pocket predictors hit 0.95 mcc open, collapse closed | solo author · cjsj semi-finalist
 - [probix labs](https://tryprobix.com/) — product lab startup for the reproducibility crisis in science research
-- [opensoma](https://ryanjmahn.github.io/opensoma/#/) - google earth for cells 
+- [opensoma](https://ryanjmahn.github.io/opensoma/#/) - google earth for cells
+- [halo](https://joinhalo.vercel.app/) - human-centric ai social network for builders 
 
 <br clear="left">
 
