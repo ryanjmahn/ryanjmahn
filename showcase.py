@@ -11,8 +11,8 @@ W, H, BAR = 900, 590, 20
 # file, label, x, y, width, crop as fractions (left, top, right, bottom); later rows sit on top
 WINDOWS = [
     ("contaminated-ancestors.png", "neurips '26 · trust-ai-eval", 24, 24, 262, (.13, .08, .87, .72)),
-    ("kras-g12d-switch-ii-benchmark.png", "cjsj · honorable mention", 612, 30, 262, (.06, .06, .94, .82)),
-    ("cartographic-generalization.png", "neurips '26 · aidar", 316, 12, 266, (.13, .08, .87, .72)),
+    ("cartographic-generalization.png", "neurips '26 · aidar", 612, 30, 262, (.13, .08, .87, .72)),
+    ("kras-g12d-switch-ii-benchmark.png", "cjsj · honorable mention", 316, 12, 266, (.06, .06, .94, .82)),
     ("univabio-home.webp", "univabio.org", 594, 326, 304, (0, 0, 1, 1)),
     ("dsh-home.webp", "dshhacks.org", 14, 316, 320, (0, 0, 1, 1)),
     ("stemise-home.webp", "stemise.org", 286, 348, 306, (0, 0, 1, 1)),
