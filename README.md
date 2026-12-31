@@ -2,7 +2,7 @@
 
 17 | trailblazing
 
-[email](mailto:ryanjmahn1@gmail.com) · [linkedin](https://www.linkedin.com/in/ryan-ahn-57b570440/) · [site](https://ryanjmahn.github.io/)
+[email](mailto:ryanjmahn1@gmail.com) · [linkedin](https://www.linkedin.com/in/ryan-ahn-57b570440/) · [x](https://x.com/ryanjaemin) · [site](https://ryanjmahn.github.io/)
 
 ---
 
