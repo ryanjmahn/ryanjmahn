@@ -2,7 +2,7 @@
 
 17 | trailblazing
 
-[email](mailto:ryanjmahn1@gmail.com) · [linkedin](https://www.linkedin.com/in/ryan-ahn-57b570440/) · [x](https://x.com/ryanjaemin) · [site](https://ryanjmahn.github.io/)
+[email](mailto:ryanjmahn1@gmail.com) · [github](https://github.com/ryanjmahn) · [linkedin](https://www.linkedin.com/in/ryan-ahn-57b570440/) · [site](https://ryanjmahn.github.io/) · [x](https://x.com/ryanjaemin)
 
 ---
 
@@ -27,5 +27,3 @@ pocket predictors hit 0.95 mcc open, collapse closed | solo author · cjsj honor
 
 **[probix labs](https://tryprobix.com/)**\
 product lab startup for the reproducibility crisis in science research
-
-[ryanjmahn.github.io](https://ryanjmahn.github.io/)
