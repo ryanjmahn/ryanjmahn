@@ -6,9 +6,7 @@
 
 ---
 
-<p align="center">
-  <a href="https://ryanjmahn.github.io/"><img src="showcase.svg" width="720" alt="Floating windows showing Ryan's three papers (Contaminated Ancestors, Cartographic Generalization, KRAS G12D) and sites (STEMise, DSH Hacks and UnivaBio)"></a>
-</p>
+<p align="center"><a href="https://ryanjmahn.github.io/assets/papers/contaminated-ancestors.pdf"><img src="showcase/contaminated-ancestors.svg" width="33.33%" align="top" alt="Paper: Contaminated Ancestors"></a><a href="https://ryanjmahn.github.io/assets/papers/kras-g12d-switch-ii-benchmark.pdf"><img src="showcase/kras-g12d-switch-ii-benchmark.svg" width="33.33%" align="top" alt="Paper: KRAS G12D pocket benchmark"></a><a href="https://ryanjmahn.github.io/assets/papers/cartographic-generalization.pdf"><img src="showcase/cartographic-generalization.svg" width="33.33%" align="top" alt="Paper: Cartographic Generalization"></a><br><a href="https://dshhacks.org/"><img src="showcase/dsh-home.svg" width="33.33%" align="top" alt="DSH Hacks"></a><a href="https://www.stemise.org/"><img src="showcase/stemise-home.svg" width="33.33%" align="top" alt="STEMise"></a><a href="https://univabio.org/"><img src="showcase/univabio-home.svg" width="33.33%" align="top" alt="UnivaBio"></a></p>
 
 #### now
 
