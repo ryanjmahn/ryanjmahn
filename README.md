@@ -1,4 +1,4 @@
-### ryan ahn
+### ryan jaemin ahn
 
 17 | trailblazing
 
